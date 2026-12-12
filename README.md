@@ -74,6 +74,11 @@ pronta para copiar e mandar no grupo.
 <p align="center"><img src="docs/telas/15-up-planejar.jpg" alt="Up: planejar subida" width="860"></p>
 <p align="center"><img src="docs/telas/16-up-celular.jpg" alt="Up no celular" width="860"></p>
 
+### Up: build, planejamento e guia do jogo (em desenvolvimento)
+Na mesma tela de Up: **planejar subida por peça** (dino, arma, quais implantes e techs, do nível atual ao desejado, com os materiais e onde farmar),
+**Build** no estilo *Build Lab* (escolhe dino, arma, implantes e techs pelas fotos, vê o status e compara builds lado a lado)
+e um **Guia do jogo** com materiais, XP por nível, implantes, techs, dinos e armas. A área mostra o aviso de *em construção* enquanto os dados do jogo são coletados.
+
 ### Minha conta
 <p align="center"><img src="docs/telas/07-minha-conta.jpg" alt="Minha conta" width="860"></p>
 
