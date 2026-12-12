@@ -33,11 +33,12 @@ com login por conta, permissões por cargo, atualização em tempo real e **app 
 | **Início** com o clã, totais de ataque, defesa e conflito e o top méritos dos 3 clãs | **Membros & pontos**: edição rápida de level, cargo, **gabinete** (rua, distrito, cidade) e pontuação |
 | **Ranking** por total, ataque, defesa ou conflito, por clã ou **geral da aliança** | **Pedidos** de troca de nick com aprovação em um clique |
 | **Liderança**: quem comanda cada clã, com poder e level | **Contas de acesso** (só o admin master): criar contas, gerar senha e **link de convite** |
+| **Cyber**: contador de 3 em 3 horas, previsão dos próximos e aviso no celular |
 | **Avisos** de guerra, evento e cyber, com sininho de não lidos | **Clãs & estoque**: cor, tag, estoque de fama e % de ajuda de cada clã |
 | **Calendário** de eventos da aliança ou de um clã | **Cargos**: catálogo de cargos e a fama necessária para cada promoção |
 | **Fama**: quanto cada um tem e quanto falta para o próximo cargo | **Envios de fama** do estoque para os membros, com histórico |
-| **Minha conta**: senha e pedido de troca de nick | **Modo guerra**: faixa de alerta para todos, ligada pelo admin |
-| **Up**: custo de cada nível (20 ao 55) em dólares e materiais, e **planejar subida** de um nível a outro | **Backup**: exportar e importar todos os dados |
+| **Minha conta**: senha, troca de nick e **controle de fama e Dino Dólar** (inicial, produção do dia e perdas) | **Modo guerra**: faixa de alerta para todos, ligada pelo admin; **cyber** com marcar, corrigir a hora e cancelar |
+| **Up**: custo de cada nível (20 ao 55) em dólares e materiais, e **planejar subida** de um nível a outro | **Relatórios (BI)**: toda mudança fica registrada (quem, o quê, de quanto para quanto), com filtros, gráficos e planilha CSV |
 | **App no celular** (Android e iPhone) com **notificações** de guerra, avisos e eventos | **Notificação automática**: publicar aviso, ligar a guerra ou criar evento avisa os celulares |
 | **Privacidade (LGPD)**: política, termos, baixar os próprios dados e excluir a conta | Tudo **atualiza sozinho** para todos quando a liderança salva algo |
 
@@ -121,6 +122,9 @@ Cada membro tem uma conta com o próprio nick. O admin master gera a senha ou ma
 - **PWA**: manifesto e *service worker* deixam o site instalável e rápido, com as telas guardadas no aparelho.
 - **Notificações push** pelo padrão Web Push: uma *Edge Function* do Supabase envia para os aparelhos inscritos,
   e o próprio banco só entrega a lista para quem é admin.
+- **Painel largo** no computador, com menu lateral e Início em blocos; no celular, menu compacto.
+- **Fica conectado**: o login é guardado no aparelho (com aviso de cookies, só o essencial) e volta sozinho mesmo se o celular limpar os dados.
+- **Backup diário automático** do banco às 3h da manhã, guardando 30 dias.
 - Gravação com **controle de versão**: se duas pessoas salvam ao mesmo tempo, ninguém sobrescreve o outro sem saber.
 - O código-fonte, o banco, a estrutura das tabelas e a lista de membros ficam em **repositórios privados**. Este repositório é só a vitrine.
 
